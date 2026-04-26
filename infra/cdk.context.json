@@ -1,0 +1,10 @@
+{
+  "hosted-zone:account=906996321992:domainName=fpfanclub.com:region=us-east-1": {
+    "Id": "/hostedzone/Z07263321723VPGZL7J8J",
+    "Name": "fpfanclub.com."
+  },
+  "hosted-zone:account=906996321992:domainName=fpfanclub.com:region=ap-northeast-1": {
+    "Id": "/hostedzone/Z07263321723VPGZL7J8J",
+    "Name": "fpfanclub.com."
+  }
+}
