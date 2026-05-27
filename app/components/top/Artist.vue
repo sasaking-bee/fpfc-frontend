@@ -50,7 +50,7 @@
       
       <div class="text-center mt-16">
         <p class="and-more-text text-h5 font-weight-black text-white en-font">
-          and more...
+          ...17 bands!!!!
         </p>
         <div class="more-line mt-2 mx-auto"></div>
       </div>
