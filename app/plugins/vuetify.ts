@@ -1,67 +1,88 @@
-// plugins/vuetify.ts
 import '@mdi/font/css/materialdesignicons.css'
-import 'vuetify/styles'
 import { createVuetify } from 'vuetify'
+
+const lightColors = {
+  background: '#ffffff',
+  surface: '#ffffff',
+  'surface-variant': '#f5f8fa',
+  primary: '#08131a',
+  secondary: '#5ac8b8',
+  error: '#b22323',
+  success: '#1e7b65',
+  warning: '#916626',
+  info: '#43709d',
+  'on-background': '#08131a',
+  'on-surface': '#08131a',
+  'on-primary': '#ffffff',
+  'on-secondary': '#08131a',
+} as const
+
+const darkColors = {
+  background: '#08131a',
+  surface: '#111d24',
+  'surface-variant': '#202a30',
+  primary: '#ffffff',
+  secondary: '#5ac8b8',
+  error: '#df7777',
+  success: '#65bda8',
+  warning: '#d5ac6c',
+  info: '#8db2d6',
+  'on-background': '#ffffff',
+  'on-surface': '#ffffff',
+  'on-primary': '#08131a',
+  'on-secondary': '#08131a',
+} as const
 
 export default defineNuxtPlugin((nuxtApp) => {
   const vuetify = createVuetify({
     ssr: true,
     theme: {
-      defaultTheme: 'FPFCTheme',
+      defaultTheme: 'FPFCLight',
       themes: {
-        FPFCTheme: {
+        FPFCLight: {
+          dark: false,
+          colors: lightColors,
+        },
+        FPFCDark: {
           dark: true,
-          colors: {
-            background: '#222222', 
-            surface: '#222222',
-            primary: '#FFFFFF',             
-            secondary: '#808080',
-            error: '#CF6679',
-            info: '#232020',
-            success: '#FFFFFF',
-            warning: '#FFFFFF',
-          },
+          colors: darkColors,
         },
       },
     },
-    
     defaults: {
-      // ボタン: 白い枠線、黒い背景
       VBtn: {
-        rounded: '0', 
-        variant: 'outlined',
-        height: 50, // 存在感を出すために高さを確保
-        class: 'text-none font-weight-black letter-spacing-1',
-        style: 'border-width: 2px;', // 枠線を太くして力強く
+        height: 48,
+        rounded: 'lg',
+        variant: 'flat',
+        class: 'text-none font-weight-bold',
       },
-      
-      // カード: 黒背景に白い枠線
       VCard: {
-        rounded: '0',
+        elevation: 0,
+        rounded: 'lg',
         variant: 'outlined',
-        class: 'border-opacity-100', // 枠線をくっきりさせる
-        style: 'border-width: 1px;',
       },
-      
-      // チップ: 白枠
       VChip: {
-        rounded: '0',
+        rounded: 'lg',
         variant: 'outlined',
-        class: 'font-weight-bold',
-        style: 'border-width: 1px;',
       },
-      
-      // 入力フォーム: 下線のみ
       VTextField: {
-        variant: 'underlined',
         color: 'primary',
+        density: 'comfortable',
+        variant: 'outlined',
       },
-
-      // アイコン
-      VIcon: {
+      VTextarea: {
         color: 'primary',
-      }
-    }
+        density: 'comfortable',
+        variant: 'outlined',
+      },
+      VAppBar: {
+        flat: true,
+      },
+      VNavigationDrawer: {
+        elevation: 0,
+      },
+    },
   })
+
   nuxtApp.vueApp.use(vuetify)
 })

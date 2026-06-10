@@ -1,7 +1,5 @@
 <template>
-  <div>
-    <TopArtist :artists="artists" />
-  </div>
+  <TopArtist :artists="artists" />
 </template>
 
 <script setup lang="ts">

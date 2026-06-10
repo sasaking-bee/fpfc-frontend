@@ -1,41 +1,53 @@
 <template>
-  <section id="fpfc" class="about-section position-relative overflow-hidden py-10 py-md-16">
-    
-    <div class="bg-noise"></div>
-    
-    <div class="bg-huge-text en-font bg-huge-text--centered">
-      MANIFESTO
+  <article id="fpfc" class="about-page page-section">
+    <div class="article-container">
+      <header class="about-header">
+        <p class="section-kicker en-font">WHAT IS #FPFC ?</p>
+        <h1 class="about-title en-font">WHAT IS #FPFC ?</h1>
+      </header>
+
+      <div class="article-content">
+        <h2 class="about-message jp-font">
+          「ファッキンパンク」という言葉に<br />
+          魅了された奴らで集うお祭り。
+        </h2>
+
+        <p class="about-statement jp-font">自分たちの遊び場は自分たちで作らなきゃ。</p>
+      </div>
     </div>
-
-    <v-container class="position-relative z-10 py-10">
-      <v-row justify="center" align="center">
-        <v-col cols="12" md="10">
-          
-          <div class="pl-md-6 position-relative">
-            
-            <div class="side-bar"></div>
-
-            <p class="text-h6 text-primary font-weight-bold mb-6 en-font d-flex align-center">
-              <span class="line mr-4"></span>
-              WHAT IS #FPFC ?
-            </p>
-
-            <h2 class="main-message font-weight-black mb-8 text-white jp-font text-h4">
-              <span>「ファッキンパンク」</span><br class="d-md-none" />
-              という言葉に<br />
-              魅了された奴らで<br class="d-md-none" />集うお祭り。
-            </h2>
-
-            <div class="tape-wrapper">
-              <p class="tape-text font-weight-bold jp-font text-h6 text-white">
-                自分たちの遊び場は自分たちで作らなきゃ。
-              </p>
-            </div>
-
-          </div>
-        </v-col>
-      </v-row>
-    </v-container>
-
-  </section>
+  </article>
 </template>
+
+<style scoped lang="scss">
+.about-page {
+  min-height: calc(100vh - var(--header-height));
+}
+
+.about-header {
+  margin-bottom: clamp(56px, 10vw, 96px);
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.about-title {
+  margin: 0;
+  font-size: clamp(32px, 6vw, 48px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.about-message {
+  margin: 0 0 56px;
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 600;
+  line-height: 1.75;
+}
+
+.about-statement {
+  padding: 24px 0 24px 24px;
+  border-left: 4px solid var(--color-brand);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 2;
+}
+</style>

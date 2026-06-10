@@ -3,7 +3,7 @@ import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
 
 export default defineNuxtConfig({
   // S3静的ホスティング用設定
-  ssr: true, 
+  ssr: true,
   app: {
     head: {
       title: 'ファッキンパンクファンクラブ 2026',
@@ -15,7 +15,8 @@ export default defineNuxtConfig({
       link: [
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Zen+Kaku+Gothic+New:wght@300;400;500;700;900&display=swap' },
+        // DESIGN.md § 3.2: 数字専用フォント Open Sans のみ読み込み
+        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap' },
       ]
     }
   },
@@ -42,6 +43,7 @@ export default defineNuxtConfig({
   },
 
   css: [
+    'vuetify/styles',
     '~/assets/main.scss',
   ],
 

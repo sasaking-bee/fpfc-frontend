@@ -1,162 +1,104 @@
 <template>
-  <section id="venue" class="venue-section position-relative overflow-hidden py-10 py-md-16">
-    
-    <div class="bg-noise"></div>
-    
-    <div class="bg-huge-text en-font">
-      HILL VALLEY
+  <section id="venue" class="venue-section">
+    <header class="venue-heading">
+      <p class="section-kicker en-font">VENUE</p>
+      <h2 class="venue-heading__title en-font">VENUE</h2>
+    </header>
+
+    <v-img
+      src="/img/top/venue-top.jpg"
+      alt=""
+      height="220"
+      cover
+      class="venue-image"
+    />
+
+    <div class="venue-content">
+      <p class="venue-area en-font">TOKYO / SHINJUKU</p>
+      <h3 class="venue-name">
+        新宿<br>
+        HILL VALLEY STUDIO
+      </h3>
+      <p class="venue-address">東京都新宿区新宿5丁目18-18</p>
+      <v-btn
+        href="https://www.google.com/maps/place/HILL+VALLEY+STUDIO/@35.694062,139.706421,17z/data=!3m1!4b1!4m6!3m5!1s0x60188cdbff9b2351:0x5a429687f8cfb2a!8m2!3d35.694062!4d139.706421!16s%2Fg%2F1s04hb3gt?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D"
+        target="_blank"
+        rel="noopener noreferrer"
+        variant="outlined"
+        append-icon="mdi-arrow-top-right"
+        block
+      >
+        Google Maps
+      </v-btn>
     </div>
-
-    <v-container class="position-relative z-10">
-      <div class="d-flex align-center mb-12">
-        <h3 class="section-title text-h3 text-md-h2 font-weight-black text-white en-font">
-          VENUE
-        </h3>
-        <div class="title-line ml-6"></div>
-      </div>
-
-      <v-row align="center" justify="center">
-        <v-col cols="12" md="7" class="position-relative">
-          <div class="image-wrapper">
-            <v-img
-              src="/img/top/venue-top.jpg"
-              height="500"
-              cover
-              class="venue-img grayscale-hover"
-            ></v-img>
-            <div class="img-border"></div>
-          </div>
-        </v-col>
-
-        <v-col cols="12" md="6" class="mt-n16 mt-md-0 ml-md-n16 position-relative z-20">
-          <div class="info-card glass-panel pa-8 pa-md-10">
-            <div class="d-flex align-start mb-4">
-              <v-icon icon="mdi-map-marker" color="primary" size="x-large" class="mt-1 mr-4"></v-icon>
-              <div>
-                <p class="text-caption text-grey-lighten-1 en-font tracking-widest mb-2">
-                  TOKYO / SHINJUKU
-                </p>
-                <h4 class="text-h4 text-md-h3 font-weight-black text-white mb-4 lh-tight">
-                  新宿<br />
-                  HILL VALLEY STUDIO
-                </h4>
-                <p class="text-body-1 text-grey-lighten-2 font-weight-bold mb-6">
-                  東京都新宿区新宿5丁目18-18
-                </p>
-                
-                <div class="d-flex flex-wrap gap-4">
-                  <v-btn
-                    href="https://www.google.com/maps/place/HILL+VALLEY+STUDIO/@35.694062,139.706421,17z/data=!3m1!4b1!4m6!3m5!1s0x60188cdbff9b2351:0x5a429687f8cfb2a!8m2!3d35.694062!4d139.706421!16s%2Fg%2F1s04hb3gt?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" 
-                    target="_blank"
-                    variant="outlined"
-                    color="white"
-                    size="large"
-                    rounded="0"
-                    class="button-modern px-8"
-                  >
-                    Google Maps
-                    <v-icon end icon="mdi-arrow-top-right" class="ml-2"></v-icon>
-                  </v-btn>
-                </div>
-              </div>
-            </div>
-          </div>
-        </v-col>
-      </v-row>
-    </v-container>
   </section>
 </template>
 
 <style scoped lang="scss">
-$primary-rgb: var(--v-theme-primary);
-
 .venue-section {
-  background-color: #111;
-  position: relative;
+  scroll-margin-top: 80px;
 }
 
-.bg-noise {
-  position: absolute;
-  top: 0; left: 0; width: 100%; height: 100%;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 1;
+.venue-heading {
+  margin-bottom: 24px;
 }
 
-.bg-huge-text {
-  position: absolute;
-  top: 20%;
-  right: -5%;
-  font-size: 12vw;
-  font-weight: 900;
-  color: transparent;
-  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.03);
-  z-index: 0;
-  line-height: 1;
-  writing-mode: vertical-rl; /* 縦書きにして変化をつける */
-  pointer-events: none;
+.venue-heading__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
 }
 
-.title-line {
-  height: 2px;
-  width: 100px;
-  background: rgb($primary-rgb);
-  box-shadow: 0 0 10px rgba($primary-rgb, 0.6);
+.venue-image {
+  border-radius: var(--radius-card);
 }
 
-.image-wrapper {
-  position: relative;
+.venue-content {
+  padding-top: 24px;
 }
 
-.venue-img {
-  filter: grayscale(100%) contrast(1.2);
-  transition: filter 0.5s ease;
+.venue-area {
+  margin: 0 0 10px;
+  color: var(--color-text-secondary);
+  font-size: 11px;
+  font-weight: 600;
 }
 
-.image-wrapper:hover .venue-img {
-  filter: grayscale(0%) contrast(1);
+.venue-name {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.45;
 }
 
-.img-border {
-  position: absolute;
-  top: 20px;
-  left: -20px;
-  width: 100%;
-  height: 100%;
-  border: 2px solid rgba($primary-rgb, 0.5);
-  z-index: -1;
-  transition: transform 0.3s ease;
+.venue-address {
+  margin: 0 0 24px;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
 }
 
-.image-wrapper:hover .img-border {
-  transform: translate(-10px, 10px);
+@media (max-width: 768px) {
+  .venue-section {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .venue-heading {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .venue-content {
+    padding-top: 0;
+  }
 }
 
-.glass-panel {
-  background: rgba(20, 20, 20, 0.7); 
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-  
-  border-radius: 0; 
-}
-
-.lh-tight {
-  line-height: 1.2 !important;
-}
-
-.tracking-widest {
-  letter-spacing: 0.2em !important;
-}
-
-.button-modern {
-  border: 1px solid rgba(255,255,255,0.5);
-  transition: all 0.3s ease;
-  
-  &:hover {
-    background-color: white !important;
-    color: black !important;
-    border-color: white;
+@media (max-width: 480px) {
+  .venue-section {
+    grid-template-columns: 1fr;
   }
 }
 </style>

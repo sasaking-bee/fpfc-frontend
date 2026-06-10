@@ -1,10 +1,10 @@
 <template>
-  <v-app>
+  <v-app class="site-shell">
     <LayoutLoading />
     <LayoutHeader />
     <LayoutDrawer />
 
-    <v-main class="bg-surface">
+    <v-main class="site-main">
       <slot />
     </v-main>
     <LayoutFooter />
